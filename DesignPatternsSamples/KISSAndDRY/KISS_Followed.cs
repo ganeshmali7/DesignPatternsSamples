@@ -12,6 +12,8 @@ namespace DesignPatternsSamples.KISSAndDRY
             double celsius = ToCelsius(inputF);
 
             Console.WriteLine($"{inputF}F is equal to {celsius}C");
+            // this is we doing for the seee the demo onn stagew
+            // gygyugbvhvbg  ygtygftyftyugfv
         }
 
         // Simple method used to convert the F to C
