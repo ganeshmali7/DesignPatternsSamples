@@ -12,7 +12,7 @@ namespace DesignPatternsSamples.SOLID
             r.Print(); 
             r.Save();
         }
-
+        // Here you can see that Report class hadnling 3 things at a time which violating the Single Responsibility Principle
         public class Report
         {
             public string Text;
